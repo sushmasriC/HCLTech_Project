@@ -1,0 +1,32 @@
+STUDENT PERFORMANCE SUMMARY
+Total students: 10
+Passed: 8
+Pass percentage: 80.00%
+Class average: 66.78
+
+Subject-wise performance
+         Average  Highest  Pass %
+maths       64.1     95.0    80.0
+python      68.6     96.0    90.0
+dbms        64.5     91.0   100.0
+os          64.8     89.0   100.0
+english     71.9     93.0   100.0
+
+Student results
+roll_no    name department  total  average grade result
+  CS101    Arun        CSE  410.0     82.0    A+   PASS
+  CS102   Priya        CSE  464.0     92.8     O   PASS
+  CS103 Karthik        CSE  248.0     49.6     F   FAIL
+  EC101 Vignesh        ECE  290.0     58.0     B   PASS
+  EC102   Meena        ECE  409.0     81.8    A+   PASS
+  EC103  Suresh        ECE  204.0     40.8     F   FAIL
+  EC104 Lakshmi        ECE  371.0     74.2     A   PASS
+  IT101   Divya         IT  376.0     75.2     A   PASS
+  IT102   Rahul         IT  240.0     48.0     C   PASS
+  IT103   Sneha         IT  327.0     65.4    B+   PASS
+
+Students who may need academic support
+roll_no    name  average result
+  CS103 Karthik     49.6   FAIL
+  EC103  Suresh     40.8   FAIL
+  IT102   Rahul     48.0   PASS

@@ -1,0 +1,189 @@
+{
+  "courses": [
+    {
+      "course_id": "C101",
+      "title": "Python Basics",
+      "category": "Programming"
+    },
+    {
+      "course_id": "C102",
+      "title": "Data Analysis with Pandas",
+      "category": "Data"
+    },
+    {
+      "course_id": "C103",
+      "title": "SQL Fundamentals",
+      "category": "Data"
+    },
+    {
+      "course_id": "C104",
+      "title": "Web Development",
+      "category": "Programming"
+    },
+    {
+      "course_id": "",
+      "title": "Cloud Basics",
+      "category": "Cloud"
+    }
+  ],
+  "learners": [
+    {
+      "learner_id": "L01",
+      "name": "Arun",
+      "email": "arun@example.com"
+    },
+    {
+      "learner_id": "L02",
+      "name": "Priya",
+      "email": "priya@example.com"
+    },
+    {
+      "learner_id": "L03",
+      "name": "Karthik",
+      "email": "karthik@example.com"
+    },
+    {
+      "learner_id": "L04",
+      "name": "Divya",
+      "email": "divya@example.com"
+    },
+    {
+      "learner_id": "L05",
+      "name": "Rahul",
+      "email": "rahul@example.com"
+    },
+    {
+      "learner_id": "L06",
+      "name": "Sneha",
+      "email": "sneha@example.com"
+    },
+    {
+      "learner_id": "L07",
+      "name": "Vignesh",
+      "email": "vignesh@example.com"
+    },
+    {
+      "learner_id": "L08",
+      "name": "Meena",
+      "email": "meena@example.com"
+    },
+    {
+      "learner_id": "L09",
+      "name": "Ravi",
+      "email": "ravi.example.com"
+    }
+  ],
+  "enrolments": [
+    {
+      "learner_id": "L01",
+      "course_id": "C101",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "learner_id": "L02",
+      "course_id": "C101",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "learner_id": "L03",
+      "course_id": "C101",
+      "progress": 60,
+      "rating": null
+    },
+    {
+      "learner_id": "L04",
+      "course_id": "C101",
+      "progress": 30,
+      "rating": 3
+    },
+    {
+      "learner_id": "L05",
+      "course_id": "C101",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "learner_id": "L06",
+      "course_id": "C101",
+      "progress": 80,
+      "rating": 4
+    },
+    {
+      "learner_id": "L01",
+      "course_id": "C102",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "learner_id": "L02",
+      "course_id": "C102",
+      "progress": 45,
+      "rating": null
+    },
+    {
+      "learner_id": "L07",
+      "course_id": "C102",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "learner_id": "L08",
+      "course_id": "C102",
+      "progress": 20,
+      "rating": 2
+    },
+    {
+      "learner_id": "L03",
+      "course_id": "C103",
+      "progress": 100,
+      "rating": 4
+    },
+    {
+      "learner_id": "L04",
+      "course_id": "C103",
+      "progress": 75,
+      "rating": null
+    },
+    {
+      "learner_id": "L05",
+      "course_id": "C103",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "learner_id": "L06",
+      "course_id": "C104",
+      "progress": 10,
+      "rating": null
+    },
+    {
+      "learner_id": "L07",
+      "course_id": "C104",
+      "progress": 55,
+      "rating": 3
+    },
+    {
+      "learner_id": "L01",
+      "course_id": "C101",
+      "progress": 100,
+      "rating": 5
+    },
+    {
+      "learner_id": "L02",
+      "course_id": "",
+      "progress": 50
+    },
+    {
+      "learner_id": "L08",
+      "course_id": "C103",
+      "progress": 120
+    },
+    {
+      "learner_id": "L08",
+      "course_id": "C104",
+      "progress": -5
+    }
+  ]
+}

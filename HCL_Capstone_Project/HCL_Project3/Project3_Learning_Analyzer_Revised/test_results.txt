@@ -1,0 +1,42 @@
+test_completion_rate (test_main.TestAnalyzer.test_completion_rate) ... ok
+test_duplicate_enrolment (test_main.TestAnalyzer.test_duplicate_enrolment) ... WARNING:root:Enrolment row 2: unknown ID or duplicate
+ok
+test_empty_dataset (test_main.TestAnalyzer.test_empty_dataset) ... ok
+test_filter (test_main.TestAnalyzer.test_filter) ... ok
+test_invalid_email (test_main.TestAnalyzer.test_invalid_email) ... WARNING:root:Learner row 1: invalid email
+ok
+test_invalid_json (test_main.TestAnalyzer.test_invalid_json) ... ERROR:root:Cannot read input: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)
+ok
+test_invalid_rating (test_main.TestAnalyzer.test_invalid_rating) ... WARNING:root:Enrolment row 1: invalid rating ignored
+ok
+test_malformed_records (test_main.TestAnalyzer.test_malformed_records) ... WARNING:root:course row 1: not an object
+WARNING:root:course row 2: missing or duplicate ID
+WARNING:root:course row 4: missing or duplicate ID
+WARNING:root:Enrolment row 1: not an object
+WARNING:root:Enrolment row 2: unknown ID or duplicate
+ok
+test_missing_course_id (test_main.TestAnalyzer.test_missing_course_id) ... WARNING:root:Enrolment row 1: unknown ID or duplicate
+ok
+test_missing_file (test_main.TestAnalyzer.test_missing_file) ... ERROR:root:Cannot read input: [Errno 2] No such file or directory: '/tmp/tmp1i27fnul/missing.json'
+ok
+test_missing_lists (test_main.TestAnalyzer.test_missing_lists) ... ERROR:root:Missing required lists
+ok
+test_progress_out_of_range (test_main.TestAnalyzer.test_progress_out_of_range) ... WARNING:root:Enrolment row 1: invalid progress
+WARNING:root:Enrolment row 1: invalid progress
+WARNING:root:Enrolment row 1: invalid progress
+WARNING:root:Enrolment row 1: invalid progress
+WARNING:root:Enrolment row 1: invalid progress
+WARNING:root:Enrolment row 1: invalid progress
+ok
+test_sample_data (test_main.TestAnalyzer.test_sample_data) ... WARNING:root:course row 5: missing or duplicate ID
+WARNING:root:Learner row 9: invalid email
+WARNING:root:Enrolment row 16: unknown ID or duplicate
+WARNING:root:Enrolment row 17: unknown ID or duplicate
+WARNING:root:Enrolment row 18: invalid progress
+WARNING:root:Enrolment row 19: invalid progress
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.060s
+
+OK

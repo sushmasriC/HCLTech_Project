@@ -1,0 +1,22 @@
+JSON file name (press Enter for data.json): COURSE ANALYTICS REPORT
+----------------------------------------
+Courses           : 4
+Learners          : 8
+Enrolments        : 15
+Completion rate   : 46.67%
+
+Course ranking (by enrolments)
+ rank                     title  enrolments  completed  completion_rate  average_progress  average_rating
+    1             Python Basics           6          3            50.00             78.33            4.20
+    2 Data Analysis with Pandas           4          2            50.00             66.25            3.67
+    3          SQL Fundamentals           3          2            66.67             91.67            4.50
+    4           Web Development           2          0             0.00             32.50            3.00
+
+Saved cleaned_data.json, course_summary.csv and report.txt; see errors.log for warnings.
+
+Filter by category (press Enter to exit): C102 - Data Analysis with Pandas
+C103 - SQL Fundamentals
+
+Filter by category (press Enter to exit): No courses found
+
+Filter by category (press Enter to exit): 

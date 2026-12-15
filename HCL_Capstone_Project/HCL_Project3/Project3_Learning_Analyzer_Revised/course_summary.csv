@@ -1,0 +1,5 @@
+rank,course_id,title,category,enrolments,completed,average_progress,average_rating,completion_rate
+1,C101,Python Basics,Programming,6,3,78.33,4.2,50.0
+2,C102,Data Analysis with Pandas,Data,4,2,66.25,3.67,50.0
+3,C103,SQL Fundamentals,Data,3,2,91.67,4.5,66.67
+4,C104,Web Development,Programming,2,0,32.5,3.0,0.0
