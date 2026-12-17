@@ -1,11 +1,5 @@
 # Online Learning Platform Data Analyzer
 
-## Student Details
-
-- **Name:** Chanda Sushmasri
-- **Roll Number:** 23211a6628
-- **Project:** HCL Placement Training – Capstone Project 3
-
 ## Project Description
 
 The Online Learning Platform Data Analyzer is a Python-based application that reads course, learner and enrolment information from a JSON dataset. It validates records, removes duplicates, analyzes learner progress and generates course rankings, completion rates and feedback summaries.
