@@ -1,11 +1,5 @@
 # Student Performance Analytics System
 
-## Student Details
-
-- **Name:** Chanda Sushmasri
-- **Roll Number:** 23211A6628
-- **Project:** HCL Placement Training – Capstone Project 1
-
 ## Project Description
 
 The Student Performance Analytics System is a Python-based, menu-driven application designed to manage student academic records and analyze their performance.
