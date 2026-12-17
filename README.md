@@ -1,13 +1,5 @@
 # HCL Placement Training – Capstone Projects
 
-## Student Details
-
-- **Student Name:** Chanda Sushmasri
-- **Roll Number:** 23211a6628
-- **Programme:** HCL Placement Training
-
-## Repository Overview
-
 This repository contains two capstone projects developed as part of the HCL Placement Training programme. These projects demonstrate the practical application of Python programming, data processing, database management, data analytics, visualization, exception handling and software testing.
 
 ## Projects Included
